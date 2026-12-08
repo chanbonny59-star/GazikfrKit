@@ -1,0 +1,9 @@
+name: GazikFrKit
+version: 1.0.0
+main: pl.gazikfr.plugin.GazikFrKit
+api-version: '1.21'
+author: GazikFrTool
+commands:
+  kit:
+    description: Komenda wygenerowana przez GazikFrTool
+    usage: /kit
